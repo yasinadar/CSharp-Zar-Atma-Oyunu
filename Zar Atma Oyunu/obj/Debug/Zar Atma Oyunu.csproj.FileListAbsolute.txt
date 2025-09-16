@@ -1,0 +1,30 @@
+C:\Users\talha\source\repos\Zar Atma Oyunu\Zar Atma Oyunu\bin\Debug\Zar Atma Oyunu.exe.config
+C:\Users\talha\source\repos\Zar Atma Oyunu\Zar Atma Oyunu\bin\Debug\Zar Atma Oyunu.exe
+C:\Users\talha\source\repos\Zar Atma Oyunu\Zar Atma Oyunu\bin\Debug\Zar Atma Oyunu.pdb
+C:\Users\talha\source\repos\Zar Atma Oyunu\Zar Atma Oyunu\obj\Debug\Zar Atma Oyunu.csproj.AssemblyReference.cache
+C:\Users\talha\source\repos\Zar Atma Oyunu\Zar Atma Oyunu\obj\Debug\Zar_Atma_Oyunu.Form1.resources
+C:\Users\talha\source\repos\Zar Atma Oyunu\Zar Atma Oyunu\obj\Debug\Zar_Atma_Oyunu.Properties.Resources.resources
+C:\Users\talha\source\repos\Zar Atma Oyunu\Zar Atma Oyunu\obj\Debug\Zar Atma Oyunu.csproj.GenerateResource.cache
+C:\Users\talha\source\repos\Zar Atma Oyunu\Zar Atma Oyunu\obj\Debug\Zar Atma Oyunu.csproj.CoreCompileInputs.cache
+C:\Users\talha\source\repos\Zar Atma Oyunu\Zar Atma Oyunu\obj\Debug\Zar Atma Oyunu.exe
+C:\Users\talha\source\repos\Zar Atma Oyunu\Zar Atma Oyunu\obj\Debug\Zar Atma Oyunu.pdb
+C:\Users\talha\OneDrive\Masaüstü\Zar Atma Oyunu\Zar Atma Oyunu\bin\Debug\Zar Atma Oyunu.exe.config
+C:\Users\talha\OneDrive\Masaüstü\Zar Atma Oyunu\Zar Atma Oyunu\bin\Debug\Zar Atma Oyunu.exe
+C:\Users\talha\OneDrive\Masaüstü\Zar Atma Oyunu\Zar Atma Oyunu\bin\Debug\Zar Atma Oyunu.pdb
+C:\Users\talha\OneDrive\Masaüstü\Zar Atma Oyunu\Zar Atma Oyunu\obj\Debug\Zar Atma Oyunu.csproj.AssemblyReference.cache
+C:\Users\talha\OneDrive\Masaüstü\Zar Atma Oyunu\Zar Atma Oyunu\obj\Debug\Zar_Atma_Oyunu.Form1.resources
+C:\Users\talha\OneDrive\Masaüstü\Zar Atma Oyunu\Zar Atma Oyunu\obj\Debug\Zar_Atma_Oyunu.Properties.Resources.resources
+C:\Users\talha\OneDrive\Masaüstü\Zar Atma Oyunu\Zar Atma Oyunu\obj\Debug\Zar Atma Oyunu.csproj.GenerateResource.cache
+C:\Users\talha\OneDrive\Masaüstü\Zar Atma Oyunu\Zar Atma Oyunu\obj\Debug\Zar Atma Oyunu.csproj.CoreCompileInputs.cache
+C:\Users\talha\OneDrive\Masaüstü\Zar Atma Oyunu\Zar Atma Oyunu\obj\Debug\Zar Atma Oyunu.exe
+C:\Users\talha\OneDrive\Masaüstü\Zar Atma Oyunu\Zar Atma Oyunu\obj\Debug\Zar Atma Oyunu.pdb
+C:\Masaüstümm\Yazılım C#\repos\Zar Atma Oyunu\Zar Atma Oyunu\bin\Debug\Zar Atma Oyunu.exe.config
+C:\Masaüstümm\Yazılım C#\repos\Zar Atma Oyunu\Zar Atma Oyunu\bin\Debug\Zar Atma Oyunu.exe
+C:\Masaüstümm\Yazılım C#\repos\Zar Atma Oyunu\Zar Atma Oyunu\bin\Debug\Zar Atma Oyunu.pdb
+C:\Masaüstümm\Yazılım C#\repos\Zar Atma Oyunu\Zar Atma Oyunu\obj\Debug\Zar Atma Oyunu.csproj.AssemblyReference.cache
+C:\Masaüstümm\Yazılım C#\repos\Zar Atma Oyunu\Zar Atma Oyunu\obj\Debug\Zar_Atma_Oyunu.Form1.resources
+C:\Masaüstümm\Yazılım C#\repos\Zar Atma Oyunu\Zar Atma Oyunu\obj\Debug\Zar_Atma_Oyunu.Properties.Resources.resources
+C:\Masaüstümm\Yazılım C#\repos\Zar Atma Oyunu\Zar Atma Oyunu\obj\Debug\Zar Atma Oyunu.csproj.GenerateResource.cache
+C:\Masaüstümm\Yazılım C#\repos\Zar Atma Oyunu\Zar Atma Oyunu\obj\Debug\Zar Atma Oyunu.csproj.CoreCompileInputs.cache
+C:\Masaüstümm\Yazılım C#\repos\Zar Atma Oyunu\Zar Atma Oyunu\obj\Debug\Zar Atma Oyunu.exe
+C:\Masaüstümm\Yazılım C#\repos\Zar Atma Oyunu\Zar Atma Oyunu\obj\Debug\Zar Atma Oyunu.pdb
